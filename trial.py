@@ -6,7 +6,7 @@ import streamlit as st
 import seaborn as sns
 import matplotlib.pyplot as plt
 #Read data
-df = pd.read_csv("D:\courses\summer training\streamlit\Streamlit-Dashboard-main\sleep.csv")
+df = pd.read_csv("sleep.csv")
 print(df.head())
 # #cleaning
 df['Sleep Disorder']= df['Sleep Disorder'].replace(np.nan,'Normal')
